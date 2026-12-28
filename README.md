@@ -2,6 +2,10 @@
 
 **A stained glass animation skill for AI agents.** You lay pieces of coloured glass, the lead between them comes by itself, and a sun rises behind the window. Every glass has its own veins, bubbles and light. All in code: no image generator and no footage.
 
+<p align="center"><a href="https://skillshubmcp.com/en/skill/videos/"><img src="https://raw.githubusercontent.com/costacx/claymation/main/media/skillshub-videos-en.jpg" width="800" alt="SkillsHub MCP: Claude skills for making videos. Styles, skills and tools to create, animate and edit"></a></p>
+
+<p align="center"><b>Looking for many more styles?</b> Visit <a href="https://skillshubmcp.com/en/skill/videos/">SkillsHub MCP</a>: visual styles, skills and tools to create, animate and edit videos with Claude, each one with its own page.</p>
+
 <p align="center"><img src="media/demo.webp" width="300" alt="The sun rises behind a dark window. A robot of glass wakes up, two birds of fire come to its hands and roses open"></p>
 
 <p align="center"><a href="media/demo.mp4">Watch the full video with sound</a></p>
@@ -109,3 +113,9 @@ They install the same way: `npx skills add costacx/<name>`.
 Made by Ricardo Xalma, [CostaCX](https://costacx.com).
 
 MIT licensed. See [NOTICE](NOTICE.md) for the font and the CostaCX brand.
+
+## ¿Hablas español?
+
+<p align="center"><a href="https://skillshubmcp.com/skill/videos/"><img src="https://raw.githubusercontent.com/costacx/claymation/main/media/skillshub-videos-es.jpg" width="800" alt="SkillsHub MCP: skills de Claude para hacer vídeos. Estilos, skills y herramientas para crear, animar y editar"></a></p>
+
+<p align="center"><b>¿Buscas muchos más estilos?</b> Entra en <a href="https://skillshubmcp.com/skill/videos/">SkillsHub MCP</a>: estilos visuales, skills y herramientas para crear, animar y editar vídeos con Claude, cada uno con su ficha.</p>
